@@ -1,14 +1,14 @@
 <?php
 
-namespace App\Filament\Resources\Products\Pages;
+namespace App\Filament\Resources\Items\Pages;
 
-use App\Filament\Resources\Products\ProductsResource;
+use App\Filament\Resources\Items\ItemResource;
 use Filament\Actions\CreateAction;
 use Filament\Resources\Pages\ListRecords;
 
-class ListProducts extends ListRecords
+class ListItems extends ListRecords
 {
-    protected static string $resource = ProductsResource::class;
+    protected static string $resource = ItemResource::class;
 
     protected function getHeaderActions(): array
     {

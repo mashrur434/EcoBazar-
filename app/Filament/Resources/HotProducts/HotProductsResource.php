@@ -13,6 +13,8 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use Illuminate\Support\Facades\DB;
+
 
 class HotProductsResource extends Resource
 {
@@ -20,7 +22,7 @@ class HotProductsResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
-    protected static ?string $recordTitleAttribute = 'Hot_products';
+    // protected static ?string $recordTitleAttribute = 'Hot_products';
 
     public static function form(Schema $schema): Schema
     {

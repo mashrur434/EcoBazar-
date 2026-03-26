@@ -9,3 +9,4 @@ class CreateHotProducts extends CreateRecord
 {
     protected static string $resource = HotProductsResource::class;
 }
+

@@ -13,16 +13,15 @@ class HotProductsForm
     {
         return $schema
             ->components([
-                 Repeater::make('image')
-                ->relationship('image') // links to Product->images() relation
-                ->schema([
+                 // links to Product->images() relation
+                
                     FileUpload::make('image')
                         ->image()
                         ->directory('Hotproducts')
                         ->disk('public') // important
                         ->required(),
-                ])
-                    ->required(),
+                
+                    
                 TextInput::make('name')
                     ->required(),
                 TextInput::make('Price')

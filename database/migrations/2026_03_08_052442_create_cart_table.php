@@ -14,9 +14,8 @@ return new class extends Migration
         Schema::create('products', function (Blueprint $table) {
     $table->id();
     $table->string('name');
-    $table->string('brand');
     $table->integer('price');
-    $table->string('country');
+    $table->string('image')->nullable();
     $table->timestamps();
 });
     }
@@ -26,6 +25,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('products');
+        Schema::dropIfExists('cart');
     }
 };

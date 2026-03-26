@@ -1,9 +1,9 @@
 @extends('layouts.app')
 
-@section('title','eco-bazar')
+@section('title', 'eco-bazar')
 
 @section('content')
-        <header class="header-area">
+    <header class="header-area">
         <div class="header-top">
             <div class="container">
                 <div class="row">
@@ -24,32 +24,35 @@
                             <!-- Language Switcher -->
                             <div class="lang-switcher">
                                 <button class="lang-btn">
-                                <img src="assets/images/language/en.png" alt="English">
-                                <span class="lang-text">English</span>
-                                <i class="fas fa-angle-down"></i>
+                                    <img src="assets/images/language/en.png" alt="English">
+                                    <span class="lang-text">English</span>
+                                    <i class="fas fa-angle-down"></i>
                                 </button>
                                 <ul class="lang-list">
-                                <li><a href="/locale/en"><span class="flag"><img src="assets/images/language/en.png" alt="English"> <span class="lang-text">English</span></a></li>
-                                <li><a href="/locale/fr"><span class="flag"><img src="assets/images/language/fr.png" alt="Arabic"> <span class="lang-text">Arabic</span></a></li>
-                                <li><a href="/locale/es"><span class="flag"><img src="assets/images/language/fr-1.png" alt="india"> <span class="lang-text">Spanish</span></a></li>
+                                    <li><a href="/locale/en"><span class="flag"><img src="assets/images/language/en.png"
+                                                    alt="English"> <span class="lang-text">English</span></a></li>
+                                    <li><a href="/locale/fr"><span class="flag"><img src="assets/images/language/fr.png"
+                                                    alt="Arabic"> <span class="lang-text">Arabic</span></a></li>
+                                    <li><a href="/locale/es"><span class="flag"><img src="assets/images/language/fr-1.png"
+                                                    alt="india"> <span class="lang-text">Spanish</span></a></li>
                                 </ul>
                             </div>
 
                             <!-- Currency Switcher -->
                             <div class="currency-switcher">
                                 <button class="currency-btn">
-                                <i class="fas fa-dollar-sign"></i>
-                                <span class="currency-text">USD</span>
-                                <i class="fas fa-angle-down"></i>
+                                    <i class="fas fa-dollar-sign"></i>
+                                    <span class="currency-text">USD</span>
+                                    <i class="fas fa-angle-down"></i>
                                 </button>
                                 <ul class="currency-list">
-                                <li><a href="#" data-currency="USD"><i class="fas fa-dollar-sign"></i> USD</a></li>
-                                <li><a href="#" data-currency="EUR"><i class="fas fa-euro-sign"></i> EUR</a></li>
-                                <li><a href="#" data-currency="GBP"><i class="fas fa-pound-sign"></i> GBP</a></li>
+                                    <li><a href="#" data-currency="USD"><i class="fas fa-dollar-sign"></i> USD</a></li>
+                                    <li><a href="#" data-currency="EUR"><i class="fas fa-euro-sign"></i> EUR</a></li>
+                                    <li><a href="#" data-currency="GBP"><i class="fas fa-pound-sign"></i> GBP</a></li>
                                 </ul>
                             </div>
                             <span class="divider">|</span>
-                              <!-- Sign In / Sign Up Buttons -->
+                            <!-- Sign In / Sign Up Buttons -->
                             <div class="auth-buttons">
                                 <a href="{{ route('Userlogin') }}" class="btn btn-signin">Log In</a>
                                 <span class="divider">/</span>
@@ -72,16 +75,16 @@
                     </div>
 
                     <div class="search-area">
-                            <form action="#" method="get">
-                                <div class="search-wrap">
-                                    <div class="form-group">
-                                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
-                                        <input type="text" class="form-control" id="search" name="search"
-                                            placeholder="Search Here" />
-                                        <button type="submit" class="search-btn">Search</button>
-                                    </div>
+                        <form action="#" method="get">
+                            <div class="search-wrap">
+                                <div class="form-group">
+                                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                                    <input type="text" class="form-control" id="search" name="search"
+                                        placeholder="Search Here" />
+                                    <button type="submit" class="search-btn">Search</button>
                                 </div>
-                            </form>
+                            </div>
+                        </form>
                     </div>
 
                     <div class="header-right">
@@ -98,7 +101,7 @@
                                 </div>
                             </a>
                         </div>
-                        
+
                         <div class="cart single-btn">
                             <a data-bs-toggle="offcanvas" href="#cartOffcanvasSidebar" role="button"
                                 aria-controls="cartOffcanvasSidebar" class="cart-btn header-btn">
@@ -115,67 +118,81 @@
                         </div>
                     </div>
                 </div>
-            </div>  
+            </div>
         </div>
 
         <div class="header-bottom">
             <nav class="navbar navbar-expand-lg navbar-dark">
-                <div class="container">  
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon icon"></span>
-                    </button> 
-                                       
+                <div class="container">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon icon"></span>
+                    </button>
+
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                        
+
                             <li class="nav-item dropdown pe-2">
-                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
                                     Home
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="#">Home-1</a></li>
                                     <li><a class="dropdown-item" href="#">Home-2</a></li>
-                                    <li><hr class="dropdown-divider"></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
                                     <li><a class="dropdown-item" href="#">Something else here</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
                                     Shop
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="#">shop-1</a></li>
                                     <li><a class="dropdown-item" href="#">shop-2</a></li>
-                                    <li><hr class="dropdown-divider"></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
                                     <li><a class="dropdown-item" href="#">Something else here</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
                                     Page
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="#">page-1</a></li>
                                     <li><a class="dropdown-item" href="#">page-2</a></li>
-                                    <li><hr class="dropdown-divider"></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
                                     <li><a class="dropdown-item" href="#">Something else here</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
                                     Blog
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="#">blog-1</a></li>
                                     <li><a class="dropdown-item" href="#">blog-2</a></li>
-                                    <li><hr class="dropdown-divider"></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
                                     <li><a class="dropdown-item" href="#">Something else here</a></li>
                                 </ul>
                             </li>
-                             <li class="nav-item">
+                            <li class="nav-item">
                                 <a class="nav-link active" aria-current="page" href="#">Contact Us</a>
                             </li>
-                             <li class="nav-item">
+                            <li class="nav-item">
                                 <a class="nav-link active" aria-current="page" href="#">About Us</a>
                             </li>
                         </ul>
@@ -186,19 +203,19 @@
                     </div>
                 </div>
             </nav>
-        </div>      
+        </div>
     </header>
 
-        <div class="hero-section container">
+    <div class="hero-section container">
         <div class="left-box">
             <div class="text-area">
                 <h1>Fresh and Healthy <br> Organic Food</h1>
                 <div class="text">
-                <div class="side-bar"></div>
-                <div>
-                <p>Sale Up to  <span>30% OFF</span></p>
-                <p>Free Shipping on all your order</p>
-                </div>
+                    <div class="side-bar"></div>
+                    <div>
+                        <p>Sale Up to <span>30% OFF</span></p>
+                        <p>Free Shipping on all your order</p>
+                    </div>
                 </div>
                 <button>Shop Now <i class="fa-solid fa-arrow-right"></i></button>
             </div>
@@ -259,51 +276,79 @@
         </div>
         <div class="row g-4">
             <!-- Use similar placeholder images for categories -->
-            <div class="col-lg-2 col-4"><div class="category-card"><img src="https://c8.alamy.com/comp/J1D2NT/big-set-icons-food-flat-style-fruits-vegetables-meat-fish-bread-milk-J1D2NT.jpg" alt="Fresh Fruit"><p>Fresh Fruit</p></div></div>
-            <div class="col-lg-2 col-4"><div class="category-card"><img src="https://thumbs.dreamstime.com/b/set-food-icons-arranged-categories-fruit-vegetables-meat-dairy-desserts-breakfast-foods-isolated-colorful-vector-images-138740576.jpg" alt="Fresh Vegetables"><p>Fresh Vegetables</p></div></div>
+            <div class="col-lg-2 col-4">
+                <div class="category-card"><img
+                        src="https://c8.alamy.com/comp/J1D2NT/big-set-icons-food-flat-style-fruits-vegetables-meat-fish-bread-milk-J1D2NT.jpg"
+                        alt="Fresh Fruit">
+                    <p>Fresh Fruit</p>
+                </div>
+            </div>
+            <div class="col-lg-2 col-4">
+                <div class="category-card"><img
+                        src="https://thumbs.dreamstime.com/b/set-food-icons-arranged-categories-fruit-vegetables-meat-dairy-desserts-breakfast-foods-isolated-colorful-vector-images-138740576.jpg"
+                        alt="Fresh Vegetables">
+                    <p>Fresh Vegetables</p>
+                </div>
+            </div>
             <!-- Repeat for other categories with same images or find more -->
             <!-- ... -->
         </div>
     </section>
 
     <!-- Popular Products -->
-    <section class="container my-5">
+    {{-- <section class="container my-5">
         <div class="d-flex justify-content-between mb-4">
             <h3 class="fw-bold">Popular Products</h3>
-            <a href="#" class="text-success">View All →</a>
-        </div>
-        <div class="row g-4">
-            <div class="col-lg-2 col-6">
-                <div class="card product-card">
-                    <span class="sale">Sale 50%</span>
-                    <img src="https://cdn.mos.cms.futurecdn.net/v2/t:66,l:0,cw:1254,ch:705,q:80,w:1254/uW9uHvW5LUYBaoZuSyEsXP.jpg" alt="Green Apple">
-                    <div class="card-body">
-                        <h6>Green Apple</h6>
-                        <p class="text-success fw-bold">$14.99 <del>$20.99</del></p>
-                    </div>
-                </div>
-            </div>
-            <!-- Add more products using other images -->
-            <div class="col-lg-2 col-6"><div class="card product-card"><img src="https://cdn.britannica.com/24/174524-050-A851D3F2/Oranges.jpg" alt="Orange"><h6>Fresh Indian Malta</h6><p>$20.00</p></div></div>
-            <div class="col-lg-2 col-6"><div class="card product-card"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/ChineseCabbage.jpg" alt="Chinese Cabbage"><h6>Chinese Cabbage</h6><p>$12.00</p></div></div>
-            <div class="col-lg-2 col-6"><div class="card product-card"><img src="http://specialtyproduce.com/sppics/588.png" alt="Green Lettuce"><h6>Green Lettuce</h6><p>$9.00</p></div></div>
-            <div class="col-lg-2 col-6"><div class="card product-card"><img src="https://images.squarespace-cdn.com/content/v1/563cf214e4b021af1b575f8a/1454030587976-GEAVFVW570BOIMK26AG2/image-asset.jpeg?format=1500w" alt="Eggplant"><h6>Eggplant</h6><p>$34.00</p></div></div>
-            <div class="col-lg-2 col-6"><div class="card product-card"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Chou-fleur_02.jpg" alt="Cauliflower"><h6>Fresh Cauliflower</h6><p>$12.00</p></div></div>
-            <div class="col-lg-2 col-6"><div class="card product-card"><img src="http://specialtyproduce.com/sppics/803.png" alt="Green Capsicum"><h6>Green Capsicum</h6><p>$8.00</p></div></div>
-            <div class="col-lg-2 col-6"><div class="card product-card"><img src="https://www.thespruceeats.com/thmb/sh-ZVre7U5XRsKD1WK0RPaOnC9I=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/types-of-green-or-fresh-chiles-2342638_final-19b50e63977e4bddac9a6a7a3af68c2b.png" alt="Green Chili"><h6>Green Chili</h6><p>$34.00</p></div></div>
-        </div>
-    </section>
+                    <a href="{{ route('products.index') }}" class="text-success">View All →</a>
+                    @foreach($hotProducts as $hotProduct)
+                        <div>
+                            <h3>{{ $hotProduct->name }}</h3>
+                            <p>{{ $hotProduct->Price }}</p>
+                            <img src="{{ asset('storage/' . $hotProduct->image) }}" alt="{{ $hotProduct->name }}"
+                                >
+                        </div>
+                    @endforeach
+
+
+                </div> --}}
+         
+       
+      
 
     <!-- Ad Banners -->
     <section class="container my-5">
+        <h3>Sale of the Month</h3>
         <div class="row g-4">
             <div class="col-md-4">
-                <div class="banner-ad bg-primary p-5 text-center">
-                    <h3>Sale of the Month</h3>
-                    <h2>00 : 02 : 18 : 46</h2>
-                    <a href="#" class="btn btn-light">Shop Now →</a>
-                    <img src="https://media.gettyimages.com/id/1247073860/photo/healthy-fresh-organic-vegetables-in-a-crate-isolated-on-white-background.jpg?s=612x612&w=gi&k=20&c=jEuMpX9tLvyQsm3S-bGO9p2pCTVGaCiBK8d-dJp5TK8=" alt="Vegetables" class="img-fluid mt-3">
-                </div>
+                
+                    
+                     <a href="{{ route('products.index') }}" class="text-success">View All →</a>
+                    @foreach($items as $item)
+                     {{ $item->name }} <br>
+                     {{ $item->Price }} <br>
+                     {{ $item->type }} <br>
+                     
+                     
+                           <img src="{{ asset('storage/'.$item->image) }}"
+     alt="{{ $item->name }}">
+                     {{ $item->quantity }} <br>
+                    <p> Description: {{ $item->detail->description ?? 'No description' }}</p> 
+
+                    <p>  Weight: {{ $item->detail->weight ?? 'No weight' }} </p><br>
+
+<form action="{{ route('cart.add', ['type' => $item->type, 'id' => $item->id]) }}" method="POST">
+@csrf
+<button type="submit">Add To Cart</button>
+</form>
+                  @csrf
+                
+                <a href="{{ route('cart') }}">View Cart</a>
+               </form>
+                        </div>
+                    @endforeach
+
+                    </div>
+                {{-- </div>
             </div>
             <div class="col-md-4">
                 <div class="banner-ad bg-dark p-5 text-center">
@@ -311,7 +356,8 @@
                     <h2>Low-Fat Meat</h2>
                     <h4>Started at $79.99</h4>
                     <a href="#" class="btn btn-light">Shop Now →</a>
-                    <img src="https://koshermeatstore.com/cdn/shop/products/Serving_suggestion_Minute_Steak_2_400x@2x.jpg?v=1737667067" alt="Meat" class="img-fluid mt-3">
+                    <img src="https://koshermeatstore.com/cdn/shop/products/Serving_suggestion_Minute_Steak_2_400x@2x.jpg?v=1737667067"
+                        alt="Meat" class="img-fluid mt-3">
                 </div>
             </div>
             <div class="col-md-4">
@@ -320,86 +366,135 @@
                     <h2>100% Fresh Fruit</h2>
                     <h4>Up to 64% OFF</h4>
                     <a href="#" class="btn btn-dark">Shop Now →</a>
-                    <img src="https://images.sbs.com.au/dims4/default/6ab3fea/2147483647/strip/true/crop/700x394+0+45/resize/1280x720!/quality/90/?url=http%3A%2F%2Fsbs-au-brightspot.s3.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2F9845bf4d-f531-4e21-b1a0-ca5c47657bfb.jpeg&imwidth=1280" alt="Fruits" class="img-fluid mt-3">
+                    <img src="https://images.sbs.com.au/dims4/default/6ab3fea/2147483647/strip/true/crop/700x394+0+45/resize/1280x720!/quality/90/?url=http%3A%2F%2Fsbs-au-brightspot.s3.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2F9845bf4d-f531-4e21-b1a0-ca5c47657bfb.jpeg&imwidth=1280"
+                        alt="Fruits" class="img-fluid mt-3">
                 </div>
             </div>
-        </div>
+        </div> --}}
     </section>
 
+    <section></section>
+    <a href="{{ route('cart') }}">View Cart</a>
+
+    </section>
     <!-- Leaf Banner -->
-    <section class="container my-5">
-        <div class="leaf-banner">
-            <h2 class="display-5 fw-bold">SUMMER SALE</h2>
-            <h3>37% OFF</h3>
-            <p>Free on all your order, Free Shipping and 30 days money-back guarantee</p>
-            <a href="#" class="btn btn-success btn-lg">Shop Now →</a>
+    {{-- <h2>Your Cart</h2>
+
+<table >
+<tr>
+<th>Name</th>
+<th>Price</th>
+<th>Quantity</th>
+<th>Total</th>
+</tr>
+
+@php $grandTotal = 0; @endphp
+
+@foreach($cart as $id => $details)
+
+@php
+$total = $details['price'] * $details['quantity'];
+$grandTotal += $total;
+@endphp
+
+<tr>
+
+<td>{{ $details['name'] }}</td>
+
+<td>{{ $details['price'] }}</td>
+
+<td>{{ $details['quantity'] }}</td>
+
+<td>{{ $total }}</td>
+
+</tr>
+
+@endforeach
+
+<tr>
+
+<td colspan="3">Grand Total</td>
+
+<td>{{ $grandTotal }}</td>
+
+</tr>
+
+</table> --}}
+
+
+
+    <div class="container my-5">
+        <div class="product-grid">
+
+            <!-- FEATURED CARD (BIG) -->
+            <div class="product-card featured">
+                <span class="discount">30% OFF</span>
+                <img src="apple.jpg">
+                <h5 class="mt-2">Featured Product</h5>
+                <div class="stars">★★★★★</div>
+                <div class="price">$120</div>
+                <p class="text-muted small">
+                    Bigger blended card covering two rows and three columns.
+                </p>
+            </div>
+
+            <!-- ROW 1 (2 SMALL CARDS) -->
+            <div class="product-card">
+                <span class="discount">10%</span>
+                <img src="chinese-cabase.jpg">
+                <h6 class="mt-2">Product</h6>
+            </div>
+
+            <div class="product-card">
+                <span class="discount">15%</span>
+                <img src="lettuce.jpg">
+                <h6 class="mt-2">Product</h6>
+            </div>
+
+            <div class="product-card">
+                <span class="discount">15%</span>
+                <img src="">
+                <h6 class="mt-2">Product</h6>
+            </div>
+
+            <!-- ROW 2 (2 SMALL CARDS) -->
+            <div class="product-card">
+                <span class="discount">20%</span>
+                <img src="">
+                <h6 class="mt-2">Product</h6>
+            </div>
+
+            <div class="product-card">
+                <span class="discount">5%</span>
+                <img src="">
+                <h6 class="mt-2">Product</h6>
+            </div>
+
+            <div class="product-card">
+                <span class="discount">5%</span>
+                <img src="">
+                <h6 class="mt-2">Product</h6>
+            </div>
+
+            <!-- ROW 3 (5 NORMAL CARDS) -->
+            <div class="product-card"><img src="">
+                <h6>Product</h6>
+            </div>
+            <div class="product-card"><img src="">
+                <h6>Product</h6>
+            </div>
+            <div class="product-card"><img src="">
+                <h6>Product</h6>
+            </div>
+            <div class="product-card"><img src="">
+                <h6>Product</h6>
+            </div>
+            <div class="product-card"><img src="">
+                <h6>Product</h6>
+            </div>
+
         </div>
-    </section>
-
-   
-
-  <div class="container my-5">
-    <div class="product-grid">
-
-        <!-- FEATURED CARD (BIG) -->
-        <div class="product-card featured">
-            <span class="discount">30% OFF</span>
-            <img src="apple.jpg">
-            <h5 class="mt-2">Featured Product</h5>
-            <div class="stars">★★★★★</div>
-            <div class="price">$120</div>
-            <p class="text-muted small">
-                Bigger blended card covering two rows and three columns.
-            </p>
-        </div>
-
-        <!-- ROW 1 (2 SMALL CARDS) -->
-        <div class="product-card">
-            <span class="discount">10%</span>
-            <img src="chinese-cabase.jpg">
-            <h6 class="mt-2">Product</h6>
-        </div>
-
-        <div class="product-card">
-            <span class="discount">15%</span>
-            <img src="lettuce.jpg">
-            <h6 class="mt-2">Product</h6>
-        </div>
-
-        <div class="product-card">
-            <span class="discount">15%</span>
-            <img src="">
-            <h6 class="mt-2">Product</h6>
-        </div>
-
-        <!-- ROW 2 (2 SMALL CARDS) -->
-        <div class="product-card">
-            <span class="discount">20%</span>
-            <img src="">
-            <h6 class="mt-2">Product</h6>
-        </div>
-
-        <div class="product-card">
-            <span class="discount">5%</span>
-            <img src="">
-            <h6 class="mt-2">Product</h6>
-        </div>
-
-        <div class="product-card">
-            <span class="discount">5%</span>
-            <img src="">
-            <h6 class="mt-2">Product</h6>
-        </div>
-
-        <!-- ROW 3 (5 NORMAL CARDS) -->
-        <div class="product-card"><img src=""><h6>Product</h6></div>
-        <div class="product-card"><img src=""><h6>Product</h6></div>
-        <div class="product-card"><img src=""><h6>Product</h6></div>
-        <div class="product-card"><img src=""><h6>Product</h6></div>
-        <div class="product-card"><img src=""><h6>Product</h6></div>
-
     </div>
-</div>
 
 
     <!-- Footer -->
@@ -423,5 +518,5 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+    </body>
 @endsection
